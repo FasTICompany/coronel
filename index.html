@@ -31,6 +31,108 @@
   <!-- Favicon editable -->
   <link rel="icon" href="psicologo.png" type="image/png" />
 
+  <style>
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f8f7f3;
+        color: #24312b;
+        line-height: 1.6;
+    }
+
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        background: rgba(248, 247, 243, 0.96);
+        border-bottom: 1px solid rgba(216, 223, 218, 0.7);
+    }
+
+    .container {
+        width: min(100% - 2rem, 1180px);
+        margin: 0 auto;
+    }
+
+    .header-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        min-height: 82px;
+    }
+
+    .brand {
+        font-size: 1.25rem;
+        font-weight: 800;
+        color: #24312b;
+        white-space: nowrap;
+        text-decoration: none;
+    }
+
+    .brand span {
+        color: #6f8b7a;
+    }
+
+    .main-nav ul {
+        display: flex;
+        align-items: center;
+        gap: 1.3rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .main-nav a {
+        text-decoration: none;
+        color: #5f6d66;
+        font-weight: 600;
+    }
+
+    .hero {
+        padding: 4rem 0 4rem;
+    }
+
+    .hero-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.3rem, 4.8vw, 4rem);
+        line-height: 1.08;
+        margin-bottom: 1rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        object-position: center top;
+        border-radius: 24px;
+        display: block;
+    }
+
+    @media (max-width: 1100px) {
+        .hero-grid {
+        grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 900px) {
+        .main-nav ul {
+        flex-wrap: wrap;
+        gap: 0.9rem;
+        }
+    }
+    </style>
+
+  <link rel="preload" href="styles.css" as="style" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
